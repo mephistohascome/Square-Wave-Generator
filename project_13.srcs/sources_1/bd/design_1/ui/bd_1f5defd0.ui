@@ -1,0 +1,23 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.983607",
+   "Default View_TopLeft":"-182,-138",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:9.0 non-TLS-threadsafe
+#  -string -flagsOSRD
+preplace port clk_0 -pg 1 -lvl 0 -x -100 -y 120 -defaultsOSRD
+preplace inst square_wave_gen_0 -pg 1 -lvl 2 -x 400 -y 190 -defaultsOSRD
+preplace inst vio_0 -pg 1 -lvl 1 -x 110 -y 100 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 1 -x 110 -y 290 -defaultsOSRD
+preplace netloc vio_0_probe_out0 1 0 2 -60 -30 270
+preplace netloc vio_0_probe_out1 1 0 2 -50 -20 260
+preplace netloc vio_0_probe_out2 1 0 2 -20 0 250
+preplace netloc clk_0_1 1 0 2 -80J -10 280
+preplace netloc square_wave_gen_0_sq_wave 1 0 3 -30 -40 NJ -40 520
+preplace netloc square_wave_gen_0_ref_clk_div2 1 0 3 -70 -50 NJ -50 530
+preplace netloc vio_0_probe_out3 1 0 2 -40 10 240
+levelinfo -pg 1 -100 110 400 550
+pagesize -pg 1 -db -bbox -sgen -190 -70 550 410
+"
+}
+
